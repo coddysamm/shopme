@@ -1,0 +1,760 @@
+@font-face {
+        font-family: 'satoshi';
+        src: url('fonts/Satoshi-Variable.ttf');
+        font-weight: 300 900;
+        font-display: swap;
+        font-style: normal;
+}
+@font-face {
+        font-family: 'integralcf';
+        src: url('fonts/Fontspring-DEMO-integralcf-bold.otf');
+        font-weight: 300 900;
+        font-display: swap;
+        font-style: normal;
+}
+.s1 {
+    background-color: #F2F0F1;
+    padding: 0px 4.25rem;
+}
+.s1-container {
+    display: flex;
+    height: 41rem;
+}
+.s1-left {
+    flex-basis: 50%;
+    height: 100%;
+    display: flex;
+    gap: 2rem;
+    flex-direction: column;
+    justify-content: center;
+}
+.s1-left h1 {
+    font-family: integralcf;
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 4rem;
+}
+.s1-left-info {
+    font-family: satoshi;
+    font-weight: 300;
+    color: #00000099;
+    width: 540px;
+}
+.s1-left button {
+    padding: 1rem 3.375rem;
+    width: 200px;
+    border-radius: 1.688rem;
+    border: none;
+    background-color: #000000;
+    color: #fff;
+    cursor: pointer;
+    font-family: satoshi;
+}
+.about-us {
+    display: flex;
+    width: 100%;
+}
+.about-us-number {
+    font-family: satoshi;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+.about-us-text {
+    color: #00000099;
+    padding-right: 1rem;
+    font-family: satoshi;
+}
+#t2, #t3 {
+    padding-left: 1.5rem;
+    border-left: 1px solid #0000001A;
+}
+.s1-right {
+    padding-top: 1.5rem;
+    flex-basis: 50%;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+.s1-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+
+}
+.streamline-sharp--star-2-solid {
+    position: absolute;
+    top: 300px;
+    left: 50px;
+    display: inline-block;
+    width: 3rem;
+    height: 3rem;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' fill-rule='evenodd' d='M15.38 8.65L12 .986L8.62 8.65L.953 12.03l7.667 3.38L12 23.078l3.38-7.668l7.667-3.38z' clip-rule='evenodd'/%3E%3C/svg%3E");
+}
+.streamline-sharp--star-2-solid2 {
+    position: absolute;
+    top: 80px;
+    right: 50px;
+    display: inline-block;
+    width: 6rem;
+    height: 6rem;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' fill-rule='evenodd' d='M15.38 8.65L12 .986L8.62 8.65L.953 12.03l7.667 3.38L12 23.078l3.38-7.668l7.667-3.38z' clip-rule='evenodd'/%3E%3C/svg%3E");
+}
+.s2 {
+    padding: 0px 4.25rem;
+    height: 7.5rem;
+    background-color: #000;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.s2 img {
+    width: 12rem;
+}
+.s2 .zara {
+    height: 3rem;
+}
+.s3 {
+    background-color: #f4f4f4;
+    height: 42rem;
+    width: 100%;
+    padding: 0px 4.25rem;
+    margin-bottom: 3rem;
+    position: relative;
+}
+.s3 h3, .s4 h3 {
+    text-align: center;
+    font-size: 3rem;
+    font-family: integralcf;
+    font-weight: bold;
+    padding: 4rem 0;
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 25rem;
+}
+.inner_container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    flex-basis: 24%;
+    height: 100%;
+}
+.arrival_img_container {
+    height: 75%;
+    cursor: pointer;
+}
+.s3 img, .s4 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1.25rem;
+}
+.arrival_title {
+    font-size: 1.1rem;
+    font-weight: 900;
+    font-family: satoshi;
+}
+.ratings {
+    display: flex;
+    gap: 0.5rem;
+}
+.ratings i {
+    color: #FFC633;
+}
+.rating_value {
+    font-weight: 500;
+    font-family: satoshi;
+}
+.prices {
+    display: flex;
+    gap: 1rem;
+    font-family: satoshi;
+    font-size: 1.5rem;
+    align-items: center;
+}
+.price {
+    font-family: satoshi;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.original-price {
+    text-decoration: line-through;
+    text-decoration-color: rgba(128, 128, 128, 0.5);
+    font-weight: bold;
+    color: rgba(128, 128, 128, 0.8);
+}
+.prices button {
+    padding: 5px 12px;
+    font-size: 1rem;
+    font-family: satoshi;
+    color: #ff0000;
+    background-color: rgba(255, 0, 0, 0.149);
+    border: none;
+    border-radius: 14px;
+}
+.buttondiv {
+    justify-content: center;
+    display: flex;
+}
+.buttondiv2 {
+    margin: 0px 4.25rem;
+    justify-content: center;
+    display: flex;
+}
+.s4_button {
+    display: none;
+    font-family: satoshi;
+    padding: 1rem 3.375rem;
+    margin-top: -2rem;
+    border-radius: 1.7rem;
+    border-width: 1px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-color: rgba(128, 128, 128, 0.3);
+    border-style: solid;
+    cursor: pointer;
+}
+.s3_button {
+    font-family: satoshi;
+    padding: 1rem 3.375rem;
+    margin-top: 3rem;
+    border-radius: 1.7rem;
+    border-width: 1px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-color: rgba(128, 128, 128, 0.3);
+    border-style: solid;
+    cursor: pointer;
+}
+.s3::after {
+    position: absolute;
+    content: "";
+    width: 90%;
+    background-color: #0000001A;
+    height: 2px;
+    bottom: -2.9rem;
+}
+.s4 {
+    background-color: #f4f4f4;
+    height: 42rem;
+    width: 100%;
+    padding: 0px 4.25rem;
+    position: relative;
+    margin-bottom: 4rem;
+}
+.s5 {
+    background-color: #f4f4f4;
+    height: 47rem;
+    width: 100%;
+    padding: 0px 4.25rem;
+}
+.s5_container {
+    width: 100%;
+    height: 100%;
+    border-radius: 1.25rem;
+    background-color: #F0F0F0;
+    padding: 4rem;
+}
+.s5 h5 {
+    font-family: integralcf;
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 900;
+    padding: 0px 0px 4rem;
+}
+.s5_grid {
+    display: grid;
+    gap: 1rem;
+    height: 25rem;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 250px);
+}
+.s5_grid img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.style1 img {
+    transform: scaleX(-1);
+    height: 600px;
+    object-position: center;
+}
+.dressstyle {
+    position: relative;
+    border-radius: 1rem;
+    overflow: hidden;
+    cursor: pointer;
+}
+.s5_grid_overlay {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-family: satoshi;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+.style1 {
+    grid-row: 1 / 1;
+    grid-column: 1 / 2;
+}
+.style2 {
+    grid-row: 1 / 2;
+    grid-column: 2 / 4;
+}
+.style2 img {
+    transform: scaleX(-1);
+    height: 600px;
+    object-position: center;
+}
+.style3 {
+    grid-row: 2 / 3;
+    grid-column: 1 / 3;
+}
+.style4 {
+    grid-row: 2 / 2;
+    grid-column: 3 / 4;
+}
+.s6 {
+    padding: 0px 4.25rem;
+    background-color: #f4f4f4;
+    height: 30rem;
+    margin-bottom: 6rem;
+}
+.s_text {
+    display: flex;
+    justify-content: space-between;
+    padding: 5rem 0px 3rem;
+    align-items: center;
+}
+.s6 h6 {
+    font-family: integralcf;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+.fa-arrow-left {
+    margin-right: 1rem;
+}
+.fa-arrow-right, .fa-arrow-left {
+    cursor: pointer;
+}
+.comment_box_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+.comment_box {
+    height: 15rem;
+    border-radius: 2rem;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgba(128, 128, 128, 0.3);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.comment_box i {
+    color: #FFC633;
+}
+.customer_name {
+    font-family: satoshi;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.comment_box .fa-circle-check {
+    color: #008000;
+}
+.comment {
+    font-family: satoshi;
+    color: #00000099;
+
+}
+.s7 {
+    padding: 10rem 4.25rem 0px;
+    background-color: #d3d3d3;
+    height: 33rem;
+    position: relative;
+}
+.top_section {
+    display: flex;
+    justify-content: space-between;
+    height: 12rem;
+    background-color: #000000;
+    border-radius: 1rem;
+    padding: 3rem;
+    align-items: center;
+    position: absolute;
+    top: -100px;
+    left: 4.25rem;
+    right: 4.25rem;
+}
+.s7 h6 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    width: 35rem;
+    font-family: integralcf;
+    font-weight: 900;
+}
+.right_top_section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 20rem;
+}
+.email-section {
+    background-color: white;
+    padding: 1rem;
+    height: 3.2rem;
+    border-radius: 3rem;
+    display: flex;
+    align-items: center;
+}
+.email-section input {
+    font-family: satoshi;
+    outline: none;
+    border: none;
+    padding: 0.5rem;
+    display: flex;
+    flex: 1;
+}
+.right_top_section button {
+    height: 3.2rem;
+    border-radius: 3rem;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    font-family: satoshi;
+    cursor: pointer;
+}
+.s7_grid {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: relative;
+    height: 12rem;
+}
+.s7_grid::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    background-color: rgba(128, 128, 128, 0.3);
+    height: 2px;
+    bottom: -2.9rem;
+}
+.grid_div {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.category2 {
+    display: none;
+    justify-content: space-between;
+}
+.category2 .grid_div {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.category2 .grid_div a {
+    text-decoration: none;
+    color: #00000099;
+    font-family: satoshi;
+}
+.grid_div a {
+    text-decoration: none;
+    color: #00000099;
+}
+.company_name {
+    font-family: integralcf;
+    font-size: 2rem;
+    font-weight: 900;
+}
+.write_up {
+    font-family: satoshi;
+    width: 18rem;
+    color: #00000099;
+}
+.s7_logos {
+    display: flex;
+    width: 4rem;
+    justify-content: space-between;
+}
+.category2 .category {
+    font-family: satoshi;
+    letter-spacing: 2px;
+    font-weight: 500;
+    color: #000;
+    font-size: 1rem;
+}
+.category {
+    font-family: satoshi;
+    letter-spacing: 2px;
+    font-weight: 500;
+    color: #000;
+    font-size: 1rem;
+}
+.grid_div a {
+    font-family: satoshi;
+}
+.copyright {
+    margin-top: 5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.copyright p {
+    font-family: satoshi;
+    color: #00000099;
+}
+.copyright_logos {
+    display: flex;
+    width: 10rem;
+    justify-content: space-between;
+}
+
+@media screen and (max-width: 480px) {
+    .s1-left-info {
+        width: 100%;
+        font-size: 1.2rem;
+        
+    }
+    .s1 {
+        padding: 0px 1rem;
+    }
+    .s1-container {
+        height: 100%;
+        align-items: center;
+        flex-direction: column;
+    }
+    .s1-left {
+        order: 1;
+        align-items: center;
+        width: 100%;
+    }
+    .s1-left h1 {
+        font-size: 2.4rem;
+        font-weight: 900;
+        line-height: 3rem;
+    }
+    .s1-right {
+        order: 2;
+    }
+    .s1-right img {
+        max-width: 100%;
+        height: auto;
+    }
+    .s1-left button {
+        display: flex;
+        width: 100%;
+        padding: 1rem 0;
+        justify-content: center;
+        font-size: 1.2rem;
+    }
+    .about-us {
+        flex: 1;
+        flex-wrap: wrap;
+        row-gap: 1rem;
+        justify-content: space-evenly;
+    }
+    .about-us-number {
+        font-size: 1.5rem;
+    }
+    .about-us-text {
+        padding-right: 0.1rem;
+    }
+    #t2 {
+        padding-left: 1rem;
+        margin-left: 1rem;
+    }
+    #t3 {
+        border: none;
+    }
+    .streamline-sharp--star-2-solid {
+        position: absolute;
+        top: 130px;
+        left: 30px;
+        display: inline-block;
+        width: 2rem;
+        height: 2rem;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' fill-rule='evenodd' d='M15.38 8.65L12 .986L8.62 8.65L.953 12.03l7.667 3.38L12 23.078l3.38-7.668l7.667-3.38z' clip-rule='evenodd'/%3E%3C/svg%3E");
+    }
+    .streamline-sharp--star-2-solid2 {
+        position: absolute;
+        top: 60px;
+        right: 30px;
+        display: inline-block;
+        width: 4rem;
+        height: 4rem;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' fill-rule='evenodd' d='M15.38 8.65L12 .986L8.62 8.65L.953 12.03l7.667 3.38L12 23.078l3.38-7.668l7.667-3.38z' clip-rule='evenodd'/%3E%3C/svg%3E");
+    }
+    .s1-right{
+        padding-top: 2rem;
+    }
+    .s2 {
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        padding: 2rem 1rem;
+        row-gap: 0.7rem;
+        height: 100%;
+    }
+    .s2 img {
+        width: 8rem;
+    }
+    .s2 .zara {
+        height: 1.4rem;
+    }
+    .s3 {
+        height: 60rem;
+        padding: 0px 1rem;
+        margin-bottom: 3rem;
+    }
+    .s3 h3,
+    .s4 h3 {
+        font-size: 2.2rem;
+        font-family: integralcf;
+        font-weight: bold;
+        padding: 2rem 0;
+    }
+    .container {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        height: 25rem;
+    }
+    .inner_container {
+        gap: 0.2rem;
+        flex-basis: 48%;
+        height: 100%;
+    }
+    .s3_button {
+        display: none;
+    }
+    .s4_button {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 4rem;
+    }
+
+    .s3::after {
+    position: absolute;
+    content: "";
+    width: 82%;
+    background-color: rgba(128, 128, 128, 0.3);
+    height: 2px;
+    bottom: -7.5rem;
+    }
+    .s4 {
+        height: 60rem;
+        padding: 0px 1rem;
+        margin-bottom: 4rem;
+    }
+    .s5 {
+        display: flex;
+        justify-content: center;
+        height: 86rem;
+        padding: 0px 1rem;
+    }
+    .s5_container {
+        padding:  1rem 4rem 1rem 4rem;
+    }
+    .s5_grid {
+        display: flex;
+        flex-direction: column;
+        height: 70rem;
+        justify-content: space-between;
+    }
+    .dressstyle {
+        grid-template-rows: 1fr;
+    }
+    .style1, .style2, .style3, .style4 {
+        flex-basis: 24%;
+    }
+    .s5 h5 {
+        font-size: 2rem;
+        padding: 0 0 2rem;
+    }
+    .s6 {
+        padding: 0px 1rem;
+        height: 70rem;
+        margin-bottom: 6rem;
+    }
+    .s6 h6 {
+        width: 20rem;
+        font-size: 2rem;
+    }
+    .comment_box_grid {
+        display: flex;
+        flex-direction: column;
+        flex: 0 0 33%;
+    }
+    .comment_box {
+        height: 13rem;
+    }
+    .s7 {
+        padding: 10rem 1rem 0px;
+        background-color: #d3d3d3;
+        height: 33rem;
+        position: relative;
+    }
+    .s7 h6 {
+        font-size: 2.3rem;
+        width: 100%;
+    }
+    .top_section {
+        flex-direction: column;
+        align-items: center;
+        height: 23rem;
+        position: absolute;
+        top: -250px;
+        left: 1rem;
+        right: 1rem;
+    }
+    .right_top_section {
+        width: 100%;
+    }
+    .email-section {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        margin-top: 1.5rem;
+    }
+    .email-section input {
+        font-family: satoshi;
+        outline: none;
+        border: none;
+        padding: 0.5rem;
+        display: flex;
+        flex: 1;
+    }
+    .s7_grid {
+        display: block;
+    }
+    .company_name {
+        font-size: 3.5rem;
+    }
+    .write_up {
+        width: 100%;
+        font-size: 1.5rem;
+    }
+    .grid_div {
+        display: none;
+    }
+    .category2 {
+        display: flex;
+    }
+}

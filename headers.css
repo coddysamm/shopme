@@ -1,0 +1,283 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: satoshi integralcf arial;
+    margin-top: 125px;
+    background-color: #f4f4f4;
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+@font-face {
+        font-family: 'satoshi';
+        src: url('fonts/Satoshi-Variable.ttf');
+        font-weight: 300 900;
+        font-display: swap;
+        font-style: normal;
+}
+@font-face {
+        font-family: 'integralcf';
+        src: url('fonts/Fontspring-DEMO-integralcf-bold.otf');
+        font-weight: 300 900;
+        font-display: swap;
+        font-style: normal;
+}
+.top-header {
+    background-color: black;
+    padding: 0.5rem 6.25rem;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    z-index: 500;
+}
+.promotion-text {
+    color: #ffffff;
+    font-family: satoshi;
+    font-size: 0.8rem;
+    font-weight: 300;   
+}
+.promotion-text a {
+    color: #fff;
+}
+.cls-button {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+.top-header i {
+    color: #fff;
+}
+.bottom_header {
+    padding: 1.5rem 0px;
+    background-color: #fff;
+    position: fixed;
+    top: 32px;
+    left: 0px;
+    right: 0px;
+    z-index: 400;
+    align-items: center;
+}
+.header-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+    padding: 0px 6.25rem;
+}
+.logo-div {
+    display: flex;
+    align-items: center;
+    font-family: satoshi;
+}
+.logo-div button {
+    display: none;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+.bar {
+    display: block;
+    height: 3px;
+    width: 1.6rem;
+    margin: 5px auto;
+    background-color: #000;
+    transition: all 0.3s ease-in-out;
+}
+.logo-div i {
+    font-size: 1.5rem;
+}
+.header-logo {
+    font-family: integralcf;
+    font-size: 2rem;
+}
+.logo-div img {
+    height: 1.5rem;
+    display: none;
+}
+.navbar-menu li a:hover {
+    background-color: #000;
+    color: #fff;
+}
+.navbar-menu li {
+    list-style: none;
+    display: none;
+}
+.navbar-menu a {
+    text-decoration: none;
+    color: #000;
+}
+.menu {
+    font-family: satoshi;
+    flex-shrink: 1;
+    font-size: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    flex-shrink: 0;
+}
+.menu select {
+    border: none;
+    font-family: satoshi;
+    font-size: 1rem;
+    cursor: pointer;
+}
+option {
+    outline: none;
+    border: none;
+    font-family: satoshi;
+}
+.menu a {
+    text-decoration: none;
+    color: black;
+}
+.search_bardiv {
+    display: flex;
+    background-color: #F0F0F0;
+    border: none;
+    width: 600px;
+    border-radius: 300px;
+    padding: 0px 18px;
+    align-items: center;
+    flex-shrink: 1;
+}
+.search_bardiv2 {
+    display: none;
+}
+.search_bardiv2 i {
+    color: #7a7a7a;
+    font-size: 1.5rem;   
+    display: none;
+}
+.right-iconsdiv2 {
+    display: none;
+    width: 70px;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+.right-iconsdiv2  i {
+    cursor: pointer;
+    display: none;
+}
+.search_bardiv i {
+    color: #7a7a7a;
+    font-size: 1.3rem;
+}
+.search_bar {
+    flex: 1;
+    padding: 12px 15px;
+    font-family: satoshi;
+    font-size: 1rem;
+    border-radius: 300px;
+    border: none;
+    outline: none;
+    background-color: #F0F0F0;
+    flex-shrink: 1;
+}
+.search_bar::placeholder {
+    font-size: inherit;
+}
+.right-iconsdiv {
+    display: flex;
+    width: 60px;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+.right-iconsdiv i {
+    cursor: pointer;
+    font-size: 1.3rem;
+}
+
+.sidebar {
+    position: fixed;
+    top: 10px;
+    left: 0px;
+    bottom: 0px;
+    width: 2rem;
+    background-color: #000;
+    z-index: 600;
+}
+.sidebar2 {
+    position: fixed;
+    top: 10px;
+    right: 0px;
+    bottom: 0px;
+    width: 2rem;
+    background-color: #000;
+    z-index: 700;
+}
+
+@media screen and (max-width: 480px) {
+    body {
+        margin-left: 0;
+        margin-right: 0px;
+    }
+    .top-header {
+    padding: 0.5rem 1rem;
+    }
+    .cls-button {
+        display: none;
+    }
+    .bottom_header {
+        padding: 1.5rem 1rem;
+        width: 100%;
+    }
+    .header-nav {
+        padding: 0px
+    }
+    .sidebar, .sidebar2{
+        display: none;
+    }
+    .header-logo {
+        align-self: center;
+    }
+    .logo-div
+    .bar {
+        display: block;
+    }
+    .menu {
+        display: none;
+    }
+    .search_bardiv {
+        flex: 0;
+    }
+    .search_bar {
+        display: none;
+    }
+    .search_bardiv2 {
+        display: block;
+    }
+    .right-iconsdiv {
+        display: none;
+    }
+    .search_bardiv i {
+        display: none;
+    }
+    .search_bardiv2 {
+        display: flex;
+        gap: 2rem;
+    }
+    .search_bardiv2 i {
+        display: block;
+        color: #000;
+    }
+    .right-iconsdiv2 {
+        display: flex;
+    }
+    .logo-div {
+        gap: 1rem;
+    }
+    .logo-div button {
+        display: block;
+    }
+    .navbar-menu {
+        backdrop-filter: blur(10px);
+    }
+}
